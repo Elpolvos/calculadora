@@ -1,0 +1,55 @@
+# Documentación de la Calculadora Científica
+
+## Descripción del Programa
+Esta es una calculadora científica virtual desarrollada en Python con una interfaz gráfica moderna y fácil de usar creada con la librería customtkinter. La calculadora es capaz de realizar una amplia gama de operaciones matemáticas, desde aritmética básica hasta funciones científicas complejas.
+
+## Funciones Disponibles
+La calculadora soporta las siguientes operaciones y funciones:
+
+### Operadores Básicos
+- **Suma (+):** Realiza la suma de dos números.
+- **Resta (-):** Realiza la resta de dos números.
+- **Multiplicación (*):** Realiza la multiplicación de dos números.
+- **División (/):** Realiza la división de dos números.
+
+### Funciones Científicas
+- **Potencia (^):** Eleva un número a la potencia de otro.
+- **Paréntesis (()):** Permite agrupar operaciones para controlar el orden de evaluación.
+- **Seno (sin):** Calcula el seno de un ángulo en radianes.
+- **Coseno (cos):** Calcula el coseno de un ángulo en radianes.
+- **Tangente (tan):** Calcula la tangente de un ángulo en radianes.
+- **Raíz Cuadrada (sqrt):** Calcula la raíz cuadrada de un número.
+- **Logaritmo Base 10 (log10):** Calcula el logaritmo en base 10 de un número.
+- **Logaritmo Natural (ln):** Calcula el logaritmo natural (base e) de un número.
+
+### Constantes
+- **Pi (pi):** Representa la constante matemática pi (π).
+- **Euler (e):** Representa la constante matemática e.
+
+### Botones de Control
+- **C:** Borra la pantalla y la expresión actual.
+- **=:** Evalúa la expresión matemática introducida y muestra el resultado.
+
+## Dependencias
+Para ejecutar esta calculadora, necesitarás tener instalado lo siguiente:
+
+- **Python:** Versión 3.6 o superior.
+- **customtkinter:** Una librería de Python para crear interfaces gráficas modernas.
+
+## Instrucciones de Instalación
+Sigue estos pasos para instalar las dependencias y ejecutar el programa:
+
+1. **Asegúrate de tener Python instalado:**
+   Puedes descargarlo desde la página oficial: https://www.python.org/downloads/
+
+2. **Instala la librería customtkinter:**
+   Abre una terminal o símbolo del sistema y ejecuta el siguiente comando:
+   ```
+   pip install customtkinter
+   ```
+
+3. **Ejecuta la calculadora:**
+   Guarda el archivo `calculadora.py` en tu ordenador. Luego, puedes ejecutarlo desde Visual Studio Code o abriendo una terminal en el directorio donde guardaste el archivo y ejecutando el siguiente comando:
+   ```
+   python calculadora.py
+   ```
